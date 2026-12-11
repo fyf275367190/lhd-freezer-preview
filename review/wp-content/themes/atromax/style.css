@@ -424,3 +424,30 @@ input[type="submit"],
 .wp-block-comments.has-background {
     padding: 1rem;
 }
+
+#dt_service.front-services .service-wrap {
+    justify-content: center;
+}
+
+#dt_post.front-blog .dt_post_item > .image {
+    aspect-ratio: 4 / 3;
+}
+
+#dt_post.front-blog .dt_post_item > .image > img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+#dt_post.front-blog .title-wrap .sec-title {
+    word-break: normal;
+    overflow-wrap: normal;
+    text-wrap: balance;
+}
+
+@media (min-width: 992px) {
+    #dt_post.front-blog .dt-row > .dt-col-lg-7 {
+        flex-basis: 83.333333%;
+        max-width: 83.333333%;
+    }
+}
