@@ -253,6 +253,12 @@ input[type="submit"],
     justify-content: space-between;
 }
 
+@media (min-width: 992px) and (max-width: 1199px) {
+    .dt_information--two .dt-information-box .content-box {
+        min-height: 10rem;
+    }
+}
+
 .dt_information--two .dt-information-box .content-box .title {
     max-width: 20rem;
     font-size: 2.4rem;
@@ -316,10 +322,15 @@ input[type="submit"],
 
 .dt_information--two .dt-information-box .image-box {
     margin-top: 3rem;
+    height: 19.8rem;
     overflow: hidden;
     position: relative;
     z-index: 9;
     border-radius: 4px;
+}
+
+.dt_information--two .dt-information-box .image-box .inner-img {
+    height: 100%;
 }
 
 .dt_information--two .dt-information-box .image-box img {
