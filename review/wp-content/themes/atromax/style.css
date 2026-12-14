@@ -451,3 +451,31 @@ input[type="submit"],
         max-width: 83.333333%;
     }
 }
+
+/* Product navigation follows the theme's existing desktop and mobile menu behavior. */
+.dt_navbar-nav .lhd-products-menu > .dropdown-menu {
+    inset-inline-start: 0;
+    width: 27rem;
+}
+
+.dt_navbar-nav .lhd-products-menu .lhd-product-family > .dropdown-menu {
+    inset-inline-start: 100%;
+    inset-inline-end: auto;
+    width: 30rem;
+}
+
+.dt_navbar-nav .lhd-products-menu .dropdown-menu a {
+    white-space: normal;
+    line-height: 1.4;
+}
+
+[dir="rtl"] .dt_navbar-nav .lhd-products-menu .lhd-product-family.menu-item-has-children > a::after {
+    inset-inline-end: 0.7rem;
+    inset-inline-start: auto;
+    transform: rotate(180deg);
+}
+
+.dt_mobilenav-mainmenu-inner .lhd-products-menu .lhd-product-family > .dropdown-menu > li > a {
+    padding-inline-start: 3.6rem;
+    padding-inline-end: 1rem;
+}
