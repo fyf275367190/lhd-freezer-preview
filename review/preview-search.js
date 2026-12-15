@@ -384,14 +384,17 @@ const pages = [
 const base = new URL('.',document.currentScript.src);
 const ar = location.pathname.startsWith(base.pathname+'ar/');
 const normalize = s => s.toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();
-const dialog = document.createElement('dialog');
-dialog.setAttribute('aria-label',ar?'نتائج البحث':'Search results');
-dialog.dir = ar?'rtl':'ltr';
-dialog.style.cssText='position:fixed;inset:0;margin:auto;width:min(92vw,650px);max-height:76vh;padding:24px;border:0;border-radius:12px;color:#20242d;background:white;box-shadow:0 16px 60px #0005;overflow:auto;overscroll-behavior:contain';
-dialog.setAttribute('data-lenis-prevent','');
-document.body.append(dialog);
-dialog.addEventListener('click',e=>{
- if(e.target.closest('a'))dialog.close();
+document.querySelectorAll('.dt_search-form').forEach(form=>{
+ const panel=document.createElement('div');
+ panel.className='preview-results';
+ panel.setAttribute('aria-live','polite');
+ panel.setAttribute('data-lenis-prevent','');
+ panel.dir=ar?'rtl':'ltr';
+ panel.style.cssText='position:absolute;inset-inline:1.5rem;top:calc(50% + 4rem);max-width:70rem;margin:auto;max-height:calc(50% - 5rem);padding:14px 20px;border-radius:6px;color:#20242d;background:white;overflow:auto;overscroll-behavior:contain;text-align:start;line-height:1.5;font-size:16px';
+ panel.hidden=true;
+ form.after(panel);
+ form.addEventListener('input',()=>{panel.hidden=true});
+ form.parentElement.querySelector('.dt_search-close')?.addEventListener('click',()=>{panel.hidden=true});
 });
 window.addEventListener('submit',e=>{
  const form=e.target;
@@ -407,26 +410,21 @@ window.addEventListener('submit',e=>{
   const text=normalize(name+' '+keywords+' '+path.split('/').pop());
   return words.every(word=>text.includes(word));
  });
- dialog.replaceChildren();
- const close=document.createElement('button');
- close.type='button';
- close.textContent='×';
- close.setAttribute('aria-label',ar?'إغلاق':'Close');
- close.style.cssText='float:inline-end;background:#ff5e14;color:white;border:0;border-radius:6px;font:24px/34px sans-serif;width:36px;cursor:pointer';
- close.onclick=()=>dialog.close();
- const heading=document.createElement('h2');
- heading.style.cssText='font-size:20px;line-height:1.5;margin:0 0 16px;overflow-wrap:anywhere';
+ const panel=form.nextElementSibling;
+ panel.replaceChildren();
+ const heading=document.createElement('div');
+ heading.style.cssText='font-size:14px;color:#526072;font-weight:600;overflow-wrap:anywhere;margin-bottom:8px';
  heading.textContent=(ar?'نتائج البحث':'Search results')+' ('+matches.length+') · '+query;
- dialog.append(close,heading);
- if(!matches.length)dialog.append(ar?'لا توجد نتائج. جرّب كلمة أخرى.':'No results. Try another keyword.');
+ panel.append(heading);
+ if(!matches.length)panel.append(ar?'لا توجد نتائج. جرّب كلمة أخرى.':'No results. Try another keyword.');
  for(const [path,name] of matches){
   const link=document.createElement('a');
   link.href=new URL(path+'/',base);
-  link.style.cssText='display:block;padding:13px 0;border-top:1px solid #ddd;font-weight:600';
+  link.style.cssText='display:block!important;position:static!important;width:auto!important;height:auto!important;line-height:1.5!important;white-space:normal!important;text-transform:none!important;color:#20242d;text-decoration:underline;text-decoration-color:#ff5e14;text-underline-offset:4px;padding:12px 0;border-top:1px solid #ddd;font-weight:600';
   link.textContent=name;
-  dialog.append(link);
+  panel.append(link);
  }
- dialog.showModal();
- dialog.scrollTop=0;
+ panel.hidden=false;
+ panel.scrollTop=0;
 },true);
 })();
