@@ -81,6 +81,11 @@ const pages = [
   "Air curtain cabinet ACC-1000 ACC-1500 ACC-2000 ACC-2500 ACC-3000"
  ],
  [
+  "ar/products/bar-counter-cabinet",
+  "خزانة البار",
+  "Bar Counter Cabinet MF-2 MF-3"
+ ],
+ [
   "ar/products/beverage-cabinet",
   "خزانة مشروبات",
   "Beverage cabinet JC-600 JJ-1200 JJ-1800"
@@ -88,12 +93,12 @@ const pages = [
  [
   "ar/products/cake-a6",
   "عرض كعك قوسي A6",
-  "Arc type cake display A6 "
+  "Arc type cake display A6 A6 A6"
  ],
  [
   "ar/products/cake-a7",
   "خزانة عرض الكعك A7",
-  "Cake display cabinet A7 "
+  "Cake display cabinet A7 A7 A7"
  ],
  [
   "ar/products/combination-island-freezer",
@@ -133,12 +138,12 @@ const pages = [
  [
   "ar/products/ice-cream-b1",
   "مجمد آيس كريم B1",
-  "Ice cream freezer B1 "
+  "Ice cream freezer B1 0.9M 1.16M 1.45M 1.69M 2.0M 2.3M"
  ],
  [
   "ar/products/ice-cream-b2",
   "مجمد آيس كريم B2",
-  "Ice cream freezer B2 "
+  "Ice cream freezer B2 1.0M 1.16M 1.32M"
  ],
  [
   "ar/products/ice-cream-freezer",
@@ -146,9 +151,14 @@ const pages = [
   "Ice cream freezer ICE-910 ICE-1180 ICE-1450"
  ],
  [
+  "ar/products/marble-pizza-workbench",
+  "طاولة بيتزا رخامية",
+  "Marble Pizza Workbench Series PZ900/380"
+ ],
+ [
   "ar/products/master-slave",
   "خزانة مزدوجة",
-  "Master-slave cabinet "
+  "Master-slave cabinet ZMR-2100 ZMR-2500 ZM-2100 ZM-2500 DCG-1200 DCG-1500 DCG-1800 DCG-2000"
  ],
  [
   "ar/products/meat-cabinet-with-upper-lid",
@@ -166,19 +176,44 @@ const pages = [
   "Right-angle cake display cabinet A2-900 A2-1200 A2-1500 A2-1800"
  ],
  [
+  "ar/products/salad-330-glass",
+  "طاولة سلطات 330 بغطاء زجاجي",
+  "330 Series Glass Cover Tabletop Salad Cabinet VRX 900/330"
+ ],
+ [
+  "ar/products/salad-330-steel",
+  "طاولة سلطات 330 بغطاء فولاذي",
+  "330 Series Steel Cover Tabletop Salad Cabinet VRX 900/330LID"
+ ],
+ [
+  "ar/products/salad-380-glass",
+  "طاولة سلطات 380 بغطاء زجاجي",
+  "380 Series Glass Cover Tabletop Salad Cabinet VRX 900/380"
+ ],
+ [
+  "ar/products/salad-380-steel",
+  "طاولة سلطات 380 بغطاء فولاذي",
+  "380 Series Steel Cover Tabletop Salad Cabinet VRX 900/380LID"
+ ],
+ [
+  "ar/products/salad-bar",
+  "طاولة السلطات",
+  "Salad Bar S900 STD"
+ ],
+ [
   "ar/products/stainless-single-door",
   "خزانة فولاذية بباب واحد",
-  "Single-door stainless steel cabinet "
+  "Single-door stainless steel cabinet S-QBSl-450CD S-QBSl-450DD S-QBSl-450SD"
  ],
  [
   "ar/products/stainless-six-door",
   "خزانة فولاذية بستة أبواب",
-  "Six-door stainless steel cabinet "
+  "Six-door stainless steel cabinet S-QBSL-1350SD S-QBSL-1350DD S-QBSL-1350CD"
  ],
  [
   "ar/products/stainless-workbench",
   "طاولة عمل فولاذية",
-  "Stainless steel workbench "
+  "Stainless steel workbench S-QBST-360SS S-QBST-360DD S-QBST-470SS S-QBST-470DD"
  ],
  [
   "ar/products/two-door-stainless-steel-cabinet",
@@ -193,7 +228,7 @@ const pages = [
  [
   "ar/products/wine-cabinet",
   "خزانة نبيذ",
-  "Wine cabinet "
+  "Wine cabinet JC-600 JJ-1200 JJ-1800 JCL-600 JJL-1200"
  ],
  [
   "ar/refrigerated-workbench-kitchen-layout",
@@ -261,6 +296,11 @@ const pages = [
   "Air curtain cabinet ACC-1000 ACC-1500 ACC-2000 ACC-2500 ACC-3000"
  ],
  [
+  "products/bar-counter-cabinet",
+  "Bar Counter Cabinet",
+  "Bar Counter Cabinet MF-2 MF-3"
+ ],
+ [
   "products/beverage-cabinet",
   "Beverage cabinet",
   "Beverage cabinet JC-600 JJ-1200 JJ-1800"
@@ -268,12 +308,12 @@ const pages = [
  [
   "products/cake-a6",
   "Arc type cake display A6",
-  "Arc type cake display A6 "
+  "Arc type cake display A6 A6 A6"
  ],
  [
   "products/cake-a7",
   "Cake display cabinet A7",
-  "Cake display cabinet A7 "
+  "Cake display cabinet A7 A7 A7"
  ],
  [
   "products/combination-island-freezer",
@@ -313,12 +353,12 @@ const pages = [
  [
   "products/ice-cream-b1",
   "Ice cream freezer B1",
-  "Ice cream freezer B1 "
+  "Ice cream freezer B1 0.9M 1.16M 1.45M 1.69M 2.0M 2.3M"
  ],
  [
   "products/ice-cream-b2",
   "Ice cream freezer B2",
-  "Ice cream freezer B2 "
+  "Ice cream freezer B2 1.0M 1.16M 1.32M"
  ],
  [
   "products/ice-cream-freezer",
@@ -326,9 +366,14 @@ const pages = [
   "Ice cream freezer ICE-910 ICE-1180 ICE-1450"
  ],
  [
+  "products/marble-pizza-workbench",
+  "Marble Pizza Workbench Series",
+  "Marble Pizza Workbench Series PZ900/380"
+ ],
+ [
   "products/master-slave",
   "Master-slave cabinet",
-  "Master-slave cabinet "
+  "Master-slave cabinet ZMR-2100 ZMR-2500 ZM-2100 ZM-2500 DCG-1200 DCG-1500 DCG-1800 DCG-2000"
  ],
  [
   "products/meat-cabinet-with-upper-lid",
@@ -346,19 +391,44 @@ const pages = [
   "Right-angle cake display cabinet A2-900 A2-1200 A2-1500 A2-1800"
  ],
  [
+  "products/salad-330-glass",
+  "330 Series Glass Cover Tabletop Salad Cabinet",
+  "330 Series Glass Cover Tabletop Salad Cabinet VRX 900/330"
+ ],
+ [
+  "products/salad-330-steel",
+  "330 Series Steel Cover Tabletop Salad Cabinet",
+  "330 Series Steel Cover Tabletop Salad Cabinet VRX 900/330LID"
+ ],
+ [
+  "products/salad-380-glass",
+  "380 Series Glass Cover Tabletop Salad Cabinet",
+  "380 Series Glass Cover Tabletop Salad Cabinet VRX 900/380"
+ ],
+ [
+  "products/salad-380-steel",
+  "380 Series Steel Cover Tabletop Salad Cabinet",
+  "380 Series Steel Cover Tabletop Salad Cabinet VRX 900/380LID"
+ ],
+ [
+  "products/salad-bar",
+  "Salad Bar",
+  "Salad Bar S900 STD"
+ ],
+ [
   "products/stainless-single-door",
   "Single-door stainless steel cabinet",
-  "Single-door stainless steel cabinet "
+  "Single-door stainless steel cabinet S-QBSl-450CD S-QBSl-450DD S-QBSl-450SD"
  ],
  [
   "products/stainless-six-door",
   "Six-door stainless steel cabinet",
-  "Six-door stainless steel cabinet "
+  "Six-door stainless steel cabinet S-QBSL-1350SD S-QBSL-1350DD S-QBSL-1350CD"
  ],
  [
   "products/stainless-workbench",
   "Stainless steel workbench",
-  "Stainless steel workbench "
+  "Stainless steel workbench S-QBST-360SS S-QBST-360DD S-QBST-470SS S-QBST-470DD"
  ],
  [
   "products/two-door-stainless-steel-cabinet",
@@ -373,7 +443,7 @@ const pages = [
  [
   "products/wine-cabinet",
   "Wine cabinet",
-  "Wine cabinet "
+  "Wine cabinet JC-600 JJ-1200 JJ-1800 JCL-600 JJL-1200"
  ],
  [
   "refrigerated-workbench-kitchen-layout",

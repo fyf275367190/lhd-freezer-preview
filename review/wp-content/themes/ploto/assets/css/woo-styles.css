@@ -2412,7 +2412,7 @@ form.woocommerce-EditAccountForm.edit-account legend {
 
 .woo-top-meta select,
 .select2-container--default .select2-selection--single .select2-selection__arrow b {
-    background-image: none
+    background-image: url('../images/icon-select.png')
 }
 
 .woocommerce ul.products li.product .loop-product-wrap .woo-thumb-wrap .product-icons-pack>a,

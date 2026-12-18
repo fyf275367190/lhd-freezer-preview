@@ -354,7 +354,7 @@ body.search .dt_pagetitle { display: none; }
   width: 42px;
   height: 42px;
   flex: none;
-  background: url("/lhd-freezer-preview/review/wp-content/uploads/lhd/prod/logo-mark-white.png") center/contain no-repeat;
+  background: url("/wp-content/uploads/lhd/prod/logo-mark-white.png") center/contain no-repeat;
 }
 .site--logo .site-title { margin: 0; line-height: 1.15; }
 .dt_mobilenav-logo .site--logo .site--title { gap: 10px; }
@@ -364,7 +364,7 @@ body.search .dt_pagetitle { display: none; }
 .lhd-fab { top: 68%; }
 /* mobile menu sits on a light panel: use the blue mark there */
 .dt_mobilenav-logo .site--title::before {
-  background-image: url("/lhd-freezer-preview/review/wp-content/uploads/lhd/prod/logo-mark.png");
+  background-image: url("/wp-content/uploads/lhd/prod/logo-mark.png");
 }
 /* the click no longer opens a second bubble */
 .lhd-fab__hint { display: none !important; }
@@ -430,4 +430,27 @@ body.search .dt_pagetitle { display: none; }
     opacity: 0;
     pointer-events: none;
     transition: none;
+}
+
+.lhd-product-page .lhd-spec-table table th { color:#000!important; font-weight:700!important; background:#eef3f6; }
+.lhd-product-page .lhd-features { padding:0; margin:0 0 1.2rem; list-style:none; }
+.lhd-product-page .lhd-features li { position:relative; padding-inline-start:18px; margin-bottom:8px; line-height:1.55; }
+.lhd-product-page .lhd-features li::before { content:""; position:absolute; inset-inline-start:0; top:.62em; width:6px; height:6px; border-radius:50%; background:#ff6014; }
+.lhd-advantages .lhd-features li { padding-block:12px; border-bottom:1px solid #e3e8ec; margin:0; }
+.lhd-advantages .lhd-features li::before { top:calc(12px + .62em); }
+.lhd-scenes-row { display:grid; grid-auto-flow:column; grid-auto-columns:minmax(0,1fr); gap:clamp(6px,1.5vw,20px); }
+.lhd-scenes-row img { width:100%; height:auto; aspect-ratio: 3/2; object-fit:cover; }
+.lhd-scenes-row img:only-child { max-height:480px; object-fit:contain; background:#f5f7f8; }
+.lhd-product-inquiry .lhd-form-wrap { max-width:none; width:100%; }
+.lhd-product-inquiry .lhd-form { border:none; padding:0; border-radius:0; background:transparent; box-shadow:none; }
+.lhd-product-inquiry .lhd-form :is(input,textarea) { border-radius:3px; background:white; }
+.lhd-product-inquiry .lhd-form__product { margin:0; }
+
+.lhd-product-page .lhd-scenes-row img {object-fit:contain;background:#f5f7f8;aspect-ratio:1;max-height:440px}
+.lhd-product-page .lhd-scenes-row img:only-child {aspect-ratio: 2/1}
+@media(max-width:640px){
+ .lhd-scenes-row {grid-auto-columns:82%;overflow-x:auto;scroll-snap-type:x mandatory}
+ .lhd-scenes-row:has(img:only-child){grid-auto-columns:100%}
+ .lhd-product-page .lhd-scenes-row img {scroll-snap-align:start}
+ .lhd-product-page .lhd-scenes-row img:only-child {aspect-ratio:4/3}
 }
