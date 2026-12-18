@@ -116,6 +116,16 @@ const pages = [
   "Curved cake display cabinet A1-900 A1-1200 A1-1500 A1-1800"
  ],
  [
+  "ar/products/economic-display-cabinet-a",
+  "خزانة عرض اقتصادية A",
+  "Economic Display Cabinet A LC-290A LC-660A LC-1010A"
+ ],
+ [
+  "ar/products/economic-display-cabinet-b",
+  "خزانة عرض اقتصادية B",
+  "Economic Display Cabinet B LC-290B LC-660B LC-1010B"
+ ],
+ [
   "ar/products/four-door-stainless-steel-cabinet",
   "خزانة فولاذية بأربعة أبواب",
   "Four-door stainless steel cabinet S-QBSL-900S S-QBSL-900D S-QBSL-900C"
@@ -329,6 +339,16 @@ const pages = [
   "products/curved-cake-display-cabinet",
   "Curved cake display cabinet",
   "Curved cake display cabinet A1-900 A1-1200 A1-1500 A1-1800"
+ ],
+ [
+  "products/economic-display-cabinet-a",
+  "Economic Display Cabinet A",
+  "Economic Display Cabinet A LC-290A LC-660A LC-1010A"
+ ],
+ [
+  "products/economic-display-cabinet-b",
+  "Economic Display Cabinet B",
+  "Economic Display Cabinet B LC-290B LC-660B LC-1010B"
  ],
  [
   "products/four-door-stainless-steel-cabinet",

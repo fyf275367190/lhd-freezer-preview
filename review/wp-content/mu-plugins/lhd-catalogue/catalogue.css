@@ -454,3 +454,9 @@ body.search .dt_pagetitle { display: none; }
  .lhd-product-page .lhd-scenes-row img {scroll-snap-align:start}
  .lhd-product-page .lhd-scenes-row img:only-child {aspect-ratio:4/3}
 }
+
+.lhd-detail__media > img[src$="ice-cream-b1-front18.png"],
+.lhd-card__media img[src$="ice-cream-b1-front18.png"] {
+  aspect-ratio:1; object-fit:cover; object-position:50% 56%;
+}
+.lhd-card__media img[src$="ice-cream-b1-front18.png"] {width:auto;max-width:100%;margin-inline:auto;}
